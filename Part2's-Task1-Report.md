@@ -107,7 +107,7 @@ The model used the final LSTM hidden representation for classification. Cross-en
 The results show that an LSTM can learn useful sequential representations from MNIST images and classify handwritten digits successfully.
 
 
-## Hyperparameters
+## Choosing Hyperparameters
 
 ### Learning Rate:
 We chose learning rate (lr) as 0.001. 
