@@ -218,3 +218,13 @@ The Task 2-specific hyperparameters were chosen to balance interpretability, sta
 `k-means k=10` was used because MNIST contains 10 digit classes and the project explicitly requires clustering with `k=10`.  
 For both t-SNE and k-means, `random_state=42` was used to ensure reproducibility.  
 In addition, `k-means n_init=10` was selected to reduce sensitivity to random centroid initialization and obtain a more stable clustering result.
+
+### Results:
+
+<img width="796" height="395" alt="Ekran Resmi 2026-05-03 ÖS 10 54 09" src="https://github.com/user-attachments/assets/8b178428-fb41-4060-9204-c6df496a7a66" />
+
+<img width="797" height="399" alt="Ekran Resmi 2026-05-03 ÖS 10 54 32" src="https://github.com/user-attachments/assets/8f0da182-138d-4948-b088-8e6f8d0dafae" />
+
+<img width="796" height="715" alt="Ekran Resmi 2026-05-03 ÖS 10 55 07" src="https://github.com/user-attachments/assets/5d511e5c-4360-4de9-88bb-a03bbe81c460" />
+
+
