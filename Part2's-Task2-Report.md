@@ -183,7 +183,7 @@ The final visualization shows both the t-SNE data points and the k-means cluster
 
 Overall, this task demonstrates that the LSTM does not only classify MNIST images, but also learns meaningful embeddings that can be visualized and clustered.
 
-## Hyperparameter Discussion
+## Choosing Hyperparameters
 
 The hyperparameters used in Task 2 can be divided into two groups.
 
