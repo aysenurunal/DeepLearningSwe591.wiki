@@ -134,3 +134,15 @@ We chose hidden_size as 128.
 When hidden_size=64 accuracies value decreased ~97%.
 
 When hidden_size=256, it took a little much more time and accuracy values increased ~99%.
+
+You can see our result's screenshots in the below.
+
+<img width="733" height="344" alt="Ekran Resmi 2026-05-03 ÖS 9 05 42" src="https://github.com/user-attachments/assets/a45f1769-0f5d-4808-b79f-996bbeef6a3f" />
+
+<img width="794" height="395" alt="Ekran Resmi 2026-05-03 ÖS 9 06 40" src="https://github.com/user-attachments/assets/19195d9a-97cc-41cc-8223-cb579778ffa7" />
+
+<img width="796" height="394" alt="Ekran Resmi 2026-05-03 ÖS 9 07 06" src="https://github.com/user-attachments/assets/93eff4c2-8788-4b1a-949f-476f91937333" />
+
+
+
+
