@@ -81,8 +81,8 @@ Test loss and test accuracy were calculated after every epoch.
 ## 8. Final Results
 At the end of training, the final training and test accuracies were printed.
 
-Final results: Final Train Accuracy: XX.XX%
-               Final Test Accuracy: XX.XX%
+Final results: Final Train Accuracy: 98.25%
+               Final Test Accuracy: 98.05%
 The test accuracy should be compared with the project target, which is approximately 90%.
 
 ## 9. Loss Curve
