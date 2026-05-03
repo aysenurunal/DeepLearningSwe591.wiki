@@ -221,6 +221,8 @@ In addition, `k-means n_init=10` was selected to reduce sensitivity to random ce
 
 ### Results:
 
+<img width="754" height="531" alt="Ekran Resmi 2026-05-03 ÖS 10 56 51" src="https://github.com/user-attachments/assets/e8c7d360-53e0-4544-9068-2b54075e7bd5" />
+
 <img width="796" height="395" alt="Ekran Resmi 2026-05-03 ÖS 10 54 09" src="https://github.com/user-attachments/assets/8b178428-fb41-4060-9204-c6df496a7a66" />
 
 <img width="797" height="399" alt="Ekran Resmi 2026-05-03 ÖS 10 54 32" src="https://github.com/user-attachments/assets/8f0da182-138d-4948-b088-8e6f8d0dafae" />
