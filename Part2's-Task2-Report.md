@@ -1,6 +1,6 @@
 [related code file link](https://github.com/aysenurunal/DeepLearningSwe591/blob/branch-aysenur/Part2_Task2.py)
 
-# Part II – Task 2: t-SNE Visualization and K-Means Clustering of LSTM Embeddings
+# Part 2 – Task 2: t-SNE Visualization and K-Means Clustering of LSTM Embeddings
 
 ## 1. Reproducibility
 
