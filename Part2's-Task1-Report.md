@@ -1,3 +1,5 @@
+[related code file link](https://github.com/aysenurunal/DeepLearningSwe591/blob/branch-aysenur/Part2_Task1.py)
+
 # Part II – Task 1: LSTM-Based MNIST Classification
 
 ## 1. Data Loading
