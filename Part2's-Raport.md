@@ -122,4 +122,7 @@ We chose epoch =10
 When epoch=5 train accuracy=96.96% and test accuracy =97.37% but from epoch=2.5 it start overfitting
 When epoch =20 train accuracy=99.13% and test accuracy = 98.28% but from epoch=4 it shows overfitting problem
 
-###Hidden Size:
+### Hidden Size:
+We chose hidden_size as 128.
+When hidden_size=64 accuracies value decreased ~97%.
+When hidden_size=256, it took a little much more time and accuracy values increased ~99%.
