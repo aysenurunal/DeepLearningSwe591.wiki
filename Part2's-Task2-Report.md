@@ -211,3 +211,10 @@ These hyperparameters are selected specifically for embedding analysis and visua
 - K-means random state: 42
 
 These parameters control how the high-dimensional embeddings are projected into 2D space and how the projected points are clustered.
+
+The Task 2-specific hyperparameters were chosen to balance interpretability, stability, and computational efficiency.  
+`t-SNE n_components=2` was selected because the goal was to visualize the embeddings in a 2D plot.  
+`t-SNE perplexity=30` was chosen as a balanced value that preserves local structure without making the visualization overly fragmented or overly smoothed.  
+`k-means k=10` was used because MNIST contains 10 digit classes and the project explicitly requires clustering with `k=10`.  
+For both t-SNE and k-means, `random_state=42` was used to ensure reproducibility.  
+In addition, `k-means n_init=10` was selected to reduce sensitivity to random centroid initialization and obtain a more stable clustering result.
