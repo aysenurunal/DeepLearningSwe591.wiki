@@ -103,3 +103,23 @@ In this task, a single-layer LSTM model was implemented for MNIST digit classifi
 The model used the final LSTM hidden representation for classification. Cross-entropy loss and the Adam optimizer were used during training.
 
 The results show that an LSTM can learn useful sequential representations from MNIST images and classify handwritten digits successfully.
+
+
+## Hyperparameters
+
+### Learning Rate:
+We chose learning rate (lr) as 0.001. 
+We tried as lr=0.01, then we found Train accuracy= 98.47 % and Test Accuracy= 97.74%.
+When lr=0.0001 then we found Train accuracy= 93.20 % and Test Accuracy= 93.42%  
+
+### Batch Size:
+We chose Batch Size (batch_size) as 128.
+When batch_size=64, it didn't change too much accuracy(both train and test accuracy ~98%) but change fluctuation in cross-entropy loss.
+When batch_size=256, (both train and test accuracy decreased 1%, ~97% but when epoch between 3-4, train and test test accuracies cross entropy loss graph and accuracy graph' train and test function is nearly same. )
+
+### Epoch:
+We chose epoch =10
+When epoch=5 train accuracy=96.96% and test accuracy =97.37% but from epoch=2.5 it start overfitting
+When epoch =20 train accuracy=99.13% and test accuracy = 98.28% but from epoch=4 it shows overfitting problem
+
+###Hidden Size:
