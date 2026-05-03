@@ -1,5 +1,7 @@
 [related code file link](https://github.com/aysenurunal/DeepLearningSwe591/blob/branch-aysenur/Part2_Task1.py)
 
+[Selman's code](https://github.com/aysenurunal/DeepLearningSwe591/tree/Selman/Project2)
+
 # Part II – Task 1: LSTM-Based MNIST Classification
 
 ## 1. Data Loading
@@ -145,6 +147,20 @@ You can see our result's screenshots in the below.
 
 <img width="796" height="394" alt="Ekran Resmi 2026-05-03 ÖS 9 07 06" src="https://github.com/user-attachments/assets/93eff4c2-8788-4b1a-949f-476f91937333" />
 
+##### Selman
+In my code I had some more graphs. Here they are: 
+###### Task 1
 
+![Project2 Task 1 Confusion Matrix](https://github.com/aysenurunal/DeepLearningSwe591/blob/Selman/Project2/Project2Task1CMatrix.png)
 
+![Project2 Task 1 Training-Test Accuracy](https://github.com/aysenurunal/DeepLearningSwe591/blob/Selman/Project2/Project2Task1TrainTestAccuracy.png)
 
+![Project2 Task1 Training Loss](https://github.com/aysenurunal/DeepLearningSwe591/blob/Selman/Project2/Project2Task1TrainingLoss.png)
+
+###### Task 2
+
+![Project2 Task2 t-SNE](https://github.com/aysenurunal/DeepLearningSwe591/blob/Selman/Project2/Project2Task2tSNE%20.png)
+
+![Project2 Task2 Training-Test Accuracy](https://github.com/aysenurunal/DeepLearningSwe591/blob/Selman/Project2/Project2Task2TrainingTestAccuracy.png)
+
+![Project2 Task2 Training Loss](https://github.com/aysenurunal/DeepLearningSwe591/blob/Selman/Project2/Project2Task2TrainingLoss.png)
